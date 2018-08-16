@@ -1,1 +1,1 @@
-# Documentation for KyBook 3
+# KyBook 3 FAQ
