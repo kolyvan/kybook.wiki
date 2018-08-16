@@ -1,5 +1,5 @@
-KyBook 1
+KyBook 1 FAQ
 
-KyBook 2
+KyBook 2 FAQ
 
-[KyBook 3](https://github.com/kolyvan/kybook/wiki/KyBook-3)
+[KyBook 3 FAQ](https://github.com/kolyvan/kybook/wiki/KyBook-3)
