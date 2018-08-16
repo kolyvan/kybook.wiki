@@ -1,5 +1,3 @@
-# How do I add multiple books to KyBook3 from Dropbox?
-
 1. Select the plus icon in the red circle.
 2. Select `File Browser`. A new icon is created called 'File Browser'.
 3. Select (the new) `File Browser`.
