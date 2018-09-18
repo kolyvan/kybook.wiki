@@ -5,3 +5,5 @@
 [What book formats does KyBook 3 support?](https://github.com/kolyvan/kybook/wiki/What-book-formats-does-KyBook-3-support%3F)
 
 [How do I search for a book in the iPad or Cataloguer bookshelves?](https://github.com/kolyvan/kybook/wiki/How-do-I-search-for-a-book-in-the-iPad-or-Cataloguer-bookshelves%3F)
+
+[How can I correct errors in KyBook's dialogues](https://github.com/kolyvan/kybook/wiki/How-can-I-correct-errors-in-KyBook's-dialogues%3F)
