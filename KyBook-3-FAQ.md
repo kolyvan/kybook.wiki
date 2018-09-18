@@ -8,4 +8,4 @@
 
 [How can I correct errors in KyBook's dialogues](https://github.com/kolyvan/kybook/wiki/How-can-I-correct-errors-in-KyBook's-dialogues%3F)
 
-[How can I get KyBook in my language?]
+[How can I get KyBook in my language?](https://github.com/kolyvan/kybook/wiki/How-can-I-get-KyBook-in-my-language%3F)
