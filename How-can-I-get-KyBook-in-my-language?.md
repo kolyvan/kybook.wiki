@@ -1,1 +1,0 @@
-You can create localization files for your locale to be included in KyBook [here](https://github.com/kolyvan/kybook3-localization)
