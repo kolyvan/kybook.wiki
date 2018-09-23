@@ -1,1 +1,0 @@
-You can edit the localization files for your locale [here](https://github.com/kolyvan/kybook3-localization).
